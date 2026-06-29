@@ -1,0 +1,15 @@
+# Ignore Virtual Environment
+myenv/
+
+# Ignore Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE / OS Metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.antigravityignore
